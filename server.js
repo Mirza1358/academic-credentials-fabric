@@ -9,7 +9,7 @@ const app = express();
 const port = 3000;
 
 app.use(bodyParser.json());
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'docs')));
 
 // --- IN-MEMORY BLOCKCHAIN MOCK ---
 // We keep the state here so it persists as long as the server runs.

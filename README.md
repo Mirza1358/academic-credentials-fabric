@@ -19,6 +19,11 @@ The system uses a **Smart Contract (Chaincode)** written in Node.js and a local 
 
 ## How to Run
 
+### Live Demo
+**[View Live Project](https://mirza1358.github.io/academic-credentials-fabric/)**
+
+> **Note**: The live demo runs in "Simulation Mode". Since GitHub Pages is static, the blockchain interactions are simulated in the browser. For the full experience with the local backend, follow the instructions below.
+
 ### Method 1: Web Interface (Recommended)
 Interact with the system through a beautiful web UI.
 ```bash
