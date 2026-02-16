@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - CredChain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">🎓 CredChain</a>
+        <div class="nav-links">
+            <a href="issue.html">Issue Credential</a>
+            <a href="verify.html">Verify Credential</a>
+            <a href="revoke.html" class="nav-danger">Revoke (Admin)</a>
+        </div>
+    </nav>
+
+    <div class="container fade-in">
+        <header style="text-align: center; margin-top: 4rem;">
+            <h1>Welcome to CredChain</h1>
+            <p style="font-size: 1.2rem;">Secure Academic Credential Verification System</p>
+        </header>
+
+        <div class="grid-menu">
+            <a href="issue.html" class="menu-card">
+                <div class="icon">🎓</div>
+                <h3>Issue Credential</h3>
+                <p>Register a new degree on the blockchain.</p>
+            </a>
+            <a href="verify.html" class="menu-card">
+                <div class="icon">✅</div>
+                <h3>Verify Credential</h3>
+                <p>Check the authenticity of a certificate.</p>
+            </a>
+            <a href="revoke.html" class="menu-card danger">
+                <div class="icon">⚠️</div>
+                <h3>Revoke (Admin)</h3>
+                <p>Invalidate a credential if necessary.</p>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>

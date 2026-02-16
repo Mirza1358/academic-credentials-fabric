@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issue Credential - CredChain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">🎓 CredChain</a>
+        <div class="nav-links">
+            <a href="issue.html" class="active">Issue Credential</a>
+            <a href="verify.html">Verify Credential</a>
+            <a href="revoke.html" class="nav-danger">Revoke (Admin)</a>
+        </div>
+    </nav>
+
+    <div class="container fade-in">
+        <div class="page-header">
+            <h2>Issue New Credential</h2>
+            <p>Fill in the details below to record a degree on the blockchain.</p>
+        </div>
+
+        <section class="card">
+            <form id="issueForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Credential ID</label>
+                        <input type="text" id="issueCredId" placeholder="e.g. C-101" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Student ID</label>
+                        <input type="text" id="issueStudentId" placeholder="e.g. S-500" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Degree Name</label>
+                    <input type="text" id="issueDegree" placeholder="e.g. B.Sc. Computer Science" required>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>University</label>
+                        <input type="text" id="issueUni" placeholder="e.g. Tech University" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Date of Issue</label>
+                        <input type="date" id="issueDate" required>
+                    </div>
+                </div>
+
+                <div style="margin-top: 1.5rem;">
+                    <button type="submit" class="btn primary">Issue Credential</button>
+                </div>
+            </form>
+            <div id="issueResult" class="result-box hidden"></div>
+        </section>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
